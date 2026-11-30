@@ -1,0 +1,6 @@
+Hafta 9 - 2. Gorev: 1000x1000 BMP Renkli ve Gri Boyut Kiyasi
+Cozunurluk              : 1000x1000 (1000000 piksel)
+Renkli BMP (3 kanal)    : 3000054 byte
+Gri Tonlamali BMP (1 k.): 1001078 byte
+Boyut Farki             : 1998976 byte
+Renkli / Gri Orani      : 3.00x
