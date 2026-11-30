@@ -1,0 +1,6 @@
+Hafta 9 - 3. Gorev: 8K 3-Kanalli BMP Piksel Bolme Sure Olcumu
+Cozunurluk              : 7680x4320 (33177600 piksel)
+Kanal Sayisi            : 3 (CV_8UC3)
+Duzenleme Suresi (ms)   : 9.7698 ms
+Duzenleme Suresi (us)   : 9769.81 us
+Cikti BMP Boyutu        : 99532854 byte
