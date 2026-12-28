@@ -1,0 +1,4 @@
+Gorseller: "scene1.row3.col1.ppm" ve "scene1.row3.col3.ppm"
+SAD: 814.603 ms
+SSD: 932.162 ms
+ZNCC: 1580.6 ms
