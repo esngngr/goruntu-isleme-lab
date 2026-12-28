@@ -1,0 +1,2 @@
+ROI Aktif: EVET
+Ten Pikseli (ROI icinde): 65304
