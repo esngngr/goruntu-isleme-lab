@@ -1,0 +1,4 @@
+Girdi: /content/girdi.jpg (525x350)
+ROI_A: x=21, y=98, w=126, h=119
+Vektor boyutu (8x8x8 HSV): 512
+L1 toplami: 1.000000
