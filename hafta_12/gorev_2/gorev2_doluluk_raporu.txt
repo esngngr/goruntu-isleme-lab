@@ -1,0 +1,52 @@
+=== fikstur_A ===
+JSON boyutu: 2485 bayt | etiket/durum anahtar sayisi: 24
+Esik 0.60 tespit: 20 | Esik 0.80 tespit: 20 | Fark: 0
+-- Detay (esik=0.60) --
+  Cep/Tespit #1 @ (66,66) skor=0.999 durum=dogru
+  Cep/Tespit #2 @ (176,66) skor=0.999 durum=dogru
+  Cep/Tespit #3 @ (286,66) skor=0.999 durum=dogru
+  Cep/Tespit #4 @ (396,66) skor=0.999 durum=dogru
+  Cep/Tespit #5 @ (616,66) skor=0.999 durum=dogru
+  Cep/Tespit #6 @ (66,176) skor=0.999 durum=dogru
+  Cep/Tespit #7 @ (176,176) skor=0.999 durum=dogru
+  Cep/Tespit #8 @ (396,176) skor=0.999 durum=dogru
+  Cep/Tespit #9 @ (506,176) skor=0.999 durum=dogru
+  Cep/Tespit #10 @ (616,176) skor=0.999 durum=dogru
+  Cep/Tespit #11 @ (66,286) skor=0.999 durum=dogru
+  Cep/Tespit #12 @ (286,286) skor=0.999 durum=dogru
+  Cep/Tespit #13 @ (396,286) skor=0.999 durum=dogru
+  Cep/Tespit #14 @ (506,286) skor=0.999 durum=dogru
+  Cep/Tespit #15 @ (616,286) skor=0.999 durum=dogru
+  Cep/Tespit #16 @ (66,396) skor=0.999 durum=dogru
+  Cep/Tespit #17 @ (176,396) skor=0.999 durum=dogru
+  Cep/Tespit #18 @ (286,396) skor=0.999 durum=dogru
+  Cep/Tespit #19 @ (396,396) skor=0.999 durum=dogru
+  Cep/Tespit #20 @ (506,396) skor=0.999 durum=dogru
+
+=== fikstur_B ===
+JSON boyutu: 2507 bayt | etiket/durum anahtar sayisi: 24
+Esik 0.60 tespit: 19 | Esik 0.80 tespit: 18 | Fark: 1
+-- Detay (esik=0.60) --
+  Cep/Tespit #1 @ (176,66) skor=0.943 durum=dogru
+  Cep/Tespit #2 @ (286,66) skor=0.949 durum=dogru
+  Cep/Tespit #3 @ (396,66) skor=0.879 durum=dogru
+  Cep/Tespit #4 @ (506,66) skor=0.952 durum=dogru
+  Cep/Tespit #5 @ (616,66) skor=0.952 durum=dogru
+  Cep/Tespit #6 @ (66,176) skor=0.938 durum=dogru
+  Cep/Tespit #7 @ (176,176) skor=0.949 durum=dogru
+  Cep/Tespit #8 @ (286,176) skor=0.955 durum=dogru
+  Cep/Tespit #9 @ (506,176) skor=0.959 durum=dogru
+  Cep/Tespit #10 @ (616,176) skor=0.959 durum=dogru
+  Cep/Tespit #11 @ (66,286) skor=0.937 durum=dogru
+  Cep/Tespit #12 @ (176,286) skor=0.949 durum=dogru
+  Cep/Tespit #13 @ (396,286) skor=0.959 durum=dogru
+  Cep/Tespit #14 @ (506,286) skor=0.960 durum=dogru
+  Cep/Tespit #15 @ (66,396) skor=0.931 durum=dogru
+  Cep/Tespit #16 @ (176,396) skor=0.945 durum=dogru
+  Cep/Tespit #17 @ (396,396) skor=0.955 durum=dogru
+  Cep/Tespit #18 @ (506,396) skor=0.683 durum=ters/egik veya kusurlu
+  Cep/Tespit #19 @ (616,396) skor=0.954 durum=dogru
+
+Yorum (0.6 vs 0.8 - fikstur_B):
+- 0.60 esigi, egik/ters yerlesmis veya isik/kusur kaynakli dusuk skorlu parcalari da yakalar; ancak yanlis pozitif (bos cep veya gurultu) riski artar.
+- 0.80 esigi, yalnizca sablona yuksek uyum gosteren parcalari tutar; egik/kusurlu/golgeli parcalar kacirilabilir (false negative).
