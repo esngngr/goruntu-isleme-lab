@@ -1,0 +1,7 @@
+Gorseller: "scene1.row3.col1.ppm" ve "scene1.row3.col3.ppm"
+Kenar piksel sayisi: 12702 / 110592 (11.49%)
+Eslenen kenar pikseli: 10571
+Seyrek stereo suresi: 83.27 ms
+Yogun (dense) blok eslestirme suresi: 445.67 ms
+Hizlanma carpani (Dense / Sparse): 5.35x
+Kenarlarda MAE (Seyrek vs Yogun): 0.00 px
