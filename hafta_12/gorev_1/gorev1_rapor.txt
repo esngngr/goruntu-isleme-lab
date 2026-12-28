@@ -1,0 +1,7 @@
+Sablon: 68x68 | Fikstur A: 750x530
+SQDIFF     -> skor=19140.0000, konum=(66, 396)
+SQDIFF_N   -> skor=0.0002, konum=(66, 396)
+CCORR      -> skor=84191784.0000, konum=(396, 176)
+CCORR_N    -> skor=0.9999, konum=(66, 286)
+CCOEFF     -> skor=9637294.0000, konum=(176, 176)
+CCOEFF_N   -> skor=0.9991, konum=(66, 396)
