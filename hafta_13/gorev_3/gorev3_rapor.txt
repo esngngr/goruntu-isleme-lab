@@ -1,0 +1,15 @@
+Hafta 13 - Gorev 3 Yakinlik Olcutleri Raporu (C++ OpenCV)
+Orijinal gorsel: /content/girdi.jpg (525x350)
+
+[ROI_A vs ROI_B]
+  Kosinus -> Renk: 0.4374 | LBP: 0.9742 | HOG: 0.7417 | Ek: 0.2137
+  Mesafe  -> Renk Bhattacharyya: 0.6361 | ChiSq: 7.7323 | LBP L1: 0.2156 | HOG L2: 0.7187
+
+[ROI_A vs ROI_C]
+  Kosinus -> Renk: 0.6637 | LBP: 0.9916 | HOG: 0.7545 | Ek: 0.1978
+  Mesafe  -> Renk Bhattacharyya: 0.3704 | ChiSq: 8.6742 | LBP L1: 0.1597 | HOG L2: 0.7007
+
+[ROI_A vs ROI_A]
+  Kosinus -> Renk: 1.0000 | LBP: 1.0000 | HOG: 1.0000 | Ek: 1.0000
+  Mesafe  -> Renk Bhattacharyya: 0.0002 | ChiSq: 0.0000 | LBP L1: 0.0000 | HOG L2: 0.0000
+
