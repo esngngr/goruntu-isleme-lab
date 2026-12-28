@@ -1,0 +1,200 @@
+=== konveyor_kolay ===
+Kare sayisi: 600 | x=480 esik=0.7
+Bulunan toplam sayim: 19
+Dogru cevap JSON icerigi:
+{
+ "video": "konveyor_kolay.mp4",
+ "boyut": [
+  960,
+  540
+ ],
+ "fps": 30,
+ "kare_sayisi": 600,
+ "bant_hizi_px_kare": 6,
+ "sayim_cizgisi_x": 480,
+ "cizgiyi_gecen_hedef_parca": 19,
+ "cizgiyi_gecen_diger_parca": 0,
+ "gecisler": [
+  {
+   "kare": 115,
+   "tur": "hedef"
+  },
+  {
+   "kare": 142,
+   "tur": "hedef"
+  },
+  {
+   "kare": 177,
+   "tur": "hedef"
+  },
+  {
+   "kare": 207,
+   "tur": "hedef"
+  },
+  {
+   "kare": 241,
+   "tur": "hedef"
+  },
+  {
+   "kare": 260,
+   "tur": "hedef"
+  },
+  {
+   "kare": 284,
+   "tur": "hedef"
+  },
+  {
+   "kare": 319,
+   "tur": "hedef"
+  },
+  {
+   "kare": 344,
+   "tur": "hedef"
+  },
+  {
+   "kare": 361,
+   "tur": "hedef"
+  },
+  {
+   "kare": 394,
+   "tur": "hedef"
+  },
+  {
+   "kare": 420,
+   "tur": "hedef"
+  },
+  {
+   "kare": 439,
+   "tur": "hedef"
+  },
+  {
+   "kare": 466,
+   "tur": "hedef"
+  },
+  {
+   "kare": 497,
+   "tur": "hedef"
+  },
+  {
+   "kare": 519,
+   "tur": "hedef"
+  },
+  {
+   "kare": 545,
+   "tur": "hedef"
+  },
+  {
+   "kare": 574,
+   "tur": "hedef"
+  },
+  {
+   "kare": 598,
+   "tur": "hedef"
+  }
+ ]
+}
+
+=== konveyor_zor ===
+Kare sayisi: 600 | x=480 esik=0.7
+Bulunan toplam sayim: 18
+Dogru cevap JSON icerigi:
+{
+ "video": "konveyor_zor.mp4",
+ "boyut": [
+  960,
+  540
+ ],
+ "fps": 30,
+ "kare_sayisi": 600,
+ "bant_hizi_px_kare": 6,
+ "sayim_cizgisi_x": 480,
+ "cizgiyi_gecen_hedef_parca": 14,
+ "cizgiyi_gecen_diger_parca": 7,
+ "gecisler": [
+  {
+   "kare": 113,
+   "tur": "hedef"
+  },
+  {
+   "kare": 125,
+   "tur": "hedef"
+  },
+  {
+   "kare": 138,
+   "tur": "square"
+  },
+  {
+   "kare": 164,
+   "tur": "hedef"
+  },
+  {
+   "kare": 192,
+   "tur": "hedef"
+  },
+  {
+   "kare": 209,
+   "tur": "hedef"
+  },
+  {
+   "kare": 242,
+   "tur": "hedef"
+  },
+  {
+   "kare": 261,
+   "tur": "hedef"
+  },
+  {
+   "kare": 292,
+   "tur": "hedef"
+  },
+  {
+   "kare": 306,
+   "tur": "square"
+  },
+  {
+   "kare": 333,
+   "tur": "hex"
+  },
+  {
+   "kare": 364,
+   "tur": "hedef"
+  },
+  {
+   "kare": 396,
+   "tur": "hedef"
+  },
+  {
+   "kare": 412,
+   "tur": "hedef"
+  },
+  {
+   "kare": 443,
+   "tur": "hedef"
+  },
+  {
+   "kare": 455,
+   "tur": "hex"
+  },
+  {
+   "kare": 482,
+   "tur": "hedef"
+  },
+  {
+   "kare": 507,
+   "tur": "square"
+  },
+  {
+   "kare": 523,
+   "tur": "square"
+  },
+  {
+   "kare": 549,
+   "tur": "hex"
+  },
+  {
+   "kare": 573,
+   "tur": "hedef"
+  }
+ ]
+}
+
