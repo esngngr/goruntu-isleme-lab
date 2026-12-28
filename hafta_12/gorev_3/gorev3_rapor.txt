@@ -1,0 +1,4 @@
+Girdi: fikstur_B.png (750x530) | Sablon: sablon_parca.png (68x68)
+my_ssd sure: 2462.9994 ms | cv::TM_SQDIFF sure: 50.5886 ms | MAE=10.6253 MaxDiff=78.0000
+my_ncc sure: 4465.4567 ms | cv::TM_CCOEFF_NORMED sure: 35.1401 ms | MAE=0.0000 MaxDiff=0.0000
+Yorum: Egimli isikta my_ncc (ortalama cikarma + norm) parlaklik kaymalarina my_ssd'den daha dayaniklidir.
