@@ -1,0 +1,7 @@
+Hafta 13 - Gorev 2 Raporu (C++ OpenCV)
+Orijinal gorsel : /content/girdi.jpg (525x350)
+ROI_A           : x=21, y=98, w=126, h=119
+LBP vektor boyutu: 256
+HOG vektor boyutu: 8100
+Ek vektor boyutu : 11 (7 log-Hu + mean/std + ORB yogunlugu)
+ORB anahtar nokta: 73
