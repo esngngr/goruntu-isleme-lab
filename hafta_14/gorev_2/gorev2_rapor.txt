@@ -1,0 +1,9 @@
+Hafta 14 - Gorev 2: 128x128 Oznitelik Matrisi Cikarimi Raporu
+Seed            : 42
+Boyut           : 128x128 (ROI/tam goruntu)
+Egitim Matrisi  : 344 x 8868 (CV_32F)
+Test Matrisi    : 147 x 8868 (CV_32F)
+  - Renk (HSV)  : 512 boyut
+  - LBP (8-komsu) : 256 boyut
+  - HOG           : 8100 boyut
+Etiket Vektoru : CV_32S (Egitim=344, Test=147)
