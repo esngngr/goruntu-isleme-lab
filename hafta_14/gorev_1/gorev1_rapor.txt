@@ -1,0 +1,14 @@
+Hafta 14 - Gorev 1: Veri Kumesi Hazirlama ve Bolumleme Raporu
+Veri Kumesi : Caltech-101
+Seed        : 42
+Sinif Limiti: en fazla 100 resim / sinif
+Oran        : %70 egitim / %30 test (sinif oranlari korunarak)
+
+Sinif         Toplam  Egitim  Test    
+airplanes     100     70      30      
+Motorbikes    100     70      30      
+watch         100     70      30      
+bonsai        100     70      30      
+butterfly     91      64      27      
+
+Genel Toplam -> Egitim: 344 | Test: 147 | Toplam: 491
