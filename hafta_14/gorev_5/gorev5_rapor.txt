@@ -1,0 +1,37 @@
+Hafta 14 - Gorev 5: Degerlendirme, Karisiklik Matrisi ve Ablasyon Raporu
+
+Model Dogruluklari (Test Kumesi):
+  - CustomKNN_k1    : 63.95%
+  - CustomKNN_k3    : 65.99%
+  - CustomKNN_k5    : 74.83%
+  - OpenCV_KNN_k1   : 63.95%
+  - OpenCV_KNN_k3   : 65.31%
+  - OpenCV_KNN_k5   : 73.47%
+  - RTrees          : 91.16%
+  - SVM_LINEAR      : 92.52%
+  - SVM_RBF         : 91.84%
+
+En Iyi Model: SVM_LINEAR (92.52%)
+
+Ozellik Ablasyonu (SVM_LINEAR):
+| Ozellik Seti | Dogruluk |
+|---|---|
+| Yalniz Renk | 59.86% |
+| Yalniz LBP  | 74.15% |
+| Yalniz HoG  | 95.24% |
+| Tumu        | 92.52% |
+
+Karisiklik Matrisi (SVM_LINEAR):
+[28, 0, 0, 2, 0;
+ 0, 29, 0, 1, 0;
+ 3, 0, 25, 1, 1;
+ 0, 0, 0, 30, 0;
+ 1, 0, 2, 0, 24]
+
+Yanlis Siniflandirilan Ornekler ve Olası Nedenleri:
+- #1 (image_0121.jpg): Gercek=airplanes, Tahmin=bonsai -> Arka plan/govde dokusu veya kanat-kontur kaymasi
+- #2 (image_0176.jpg): Gercek=airplanes, Tahmin=bonsai -> Arka plan/govde dokusu veya kanat-kontur kaymasi
+- #3 (image_0368.jpg): Gercek=Motorbikes, Tahmin=bonsai -> 128x128 tam cerceve olcekleme ve renk/gradyan ortusmesi
+- #4 (image_0109.jpg): Gercek=watch, Tahmin=airplanes -> 128x128 tam cerceve olcekleme ve renk/gradyan ortusmesi
+- #5 (image_0206.jpg): Gercek=watch, Tahmin=airplanes -> 128x128 tam cerceve olcekleme ve renk/gradyan ortusmesi
+- #6 (image_0225.jpg): Gercek=watch, Tahmin=airplanes -> 128x128 tam cerceve olcekleme ve renk/gradyan ortusmesi
