@@ -1,0 +1,7 @@
+Hafta 14 - Gorev 3: Ozel KNN (Kosinus) vs cv::ml::KNearest
+Egitim: 344x8868 | Test: 147x8868
+
+k       Ozel KNN (Kosinus)    cv::ml::KNearest      
+1       63.94%                63.94%                
+3       65.98%                65.30%                
+5       74.82%                73.46%                
