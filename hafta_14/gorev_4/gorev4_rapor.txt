@@ -1,0 +1,7 @@
+Hafta 14 - Gorev 4: SVM (trainAuto) ve RTrees Kaydet/Yukle Raporu
+Egitim: 344x8868 | Test: 147x8868
+
+Model          Dogruluk      Sure (s)    XML Dosyasi
+SVM_LINEAR     92.52%        8.10        svm_linear.xml
+SVM_RBF        91.84%        79.93       svm_rbf.xml
+RTrees         91.16%        0.77        rtrees.xml
